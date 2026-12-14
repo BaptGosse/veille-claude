@@ -1,5 +1,5 @@
 {
- "genere": "2026-11-12",
+ "genere": "2026-12-11",
  "communs": [
   {
    "chemin": "README.md",
@@ -365,8 +365,132 @@
      "titre": "Glossaire - MCP"
     }
    ],
-   "fiches": []
+   "fiches": [
+    {
+     "chemin": "05-mcp/fiches/2026-12-11_secrets-des-serveurs-mcp.md",
+     "titre": "secrets des serveurs mcp",
+     "date": "2026-12-11",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "securite",
+      "integration",
+      "serveur"
+     ],
+     "lien": "claude-code",
+     "resume": "Un serveur MCP local reçoit ses secrets, clés d'API et jetons, par variables d'environnement, et le risque principal n'est pas le protocole mais l'endroit où ces secrets restent écrits en clair."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-12-03_permissions-de-deux-serveurs-de-reference.md",
+     "titre": "permissions de deux serveurs de reference",
+     "date": "2026-12-03",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "serveur",
+      "securite",
+      "autorisation"
+     ],
+     "lien": "claude-code",
+     "resume": "J'ai relevé les permissions de deux serveurs de référence, Filesystem et Fetch : tous deux s'exécutent en local avec les droits de l'utilisateur, et c'est leur configuration, pas le protocole, qui limite ce qu'ils peuvent toucher."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-26_skills-servies-par-mcp.md",
+     "titre": "skills servies par mcp",
+     "date": "2026-11-26",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "integration",
+      "specification",
+      "securite"
+     ],
+     "lien": "skills",
+     "resume": "Depuis le 25 novembre, Claude Code charge les skills que lui envoie un serveur MCP : une skill peut maintenant arriver par un connecteur, sans que personne l'ait installée à la main."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-19_extension-events.md",
+     "titre": "extension events",
+     "date": "2026-11-19",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "specification",
+      "integration"
+     ],
+     "lien": "agents",
+     "resume": "L'extension Events, finalisée le 19 novembre, permet à un agent de réagir à ce qui se passe dans un outil de l'entreprise sans que personne ne lui demande : MCP n'est plus seulement « on demande, le serveur répond »."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-12_risques-dun-serveur-tiers.md",
+     "titre": "risques dun serveur tiers",
+     "date": "2026-11-12",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "securite",
+      "serveur",
+      "autorisation"
+     ],
+     "lien": "skills",
+     "resume": "La documentation du protocole nomme elle-même les risques d'un serveur tiers, et le plus simple à comprendre est aussi le plus grave : un serveur local est un programme qui s'exécute avec les droits de l'utilisateur."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-12_ouvrir-son-si-a-un-agent.md",
+     "titre": "ouvrir son si a un agent",
+     "date": "2026-11-12",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "integration",
+      "autorisation",
+      "securite"
+     ],
+     "lien": "modeles",
+     "resume": "Pour ouvrir son système d'information à Claude par MCP, une entreprise a trois leviers, l'IdP qui décide qui accède à quel serveur, la configuration imposée aux postes, et la liste des outils autorisés, mais le connecteur de l'API impose un serveur exposé sur internet."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-12_ce-que-le-protocole-expose.md",
+     "titre": "ce que le protocole expose",
+     "date": "2026-11-12",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "specification",
+      "serveur"
+     ],
+     "lien": "skills",
+     "resume": "Un serveur MCP expose trois choses, des outils, des ressources et des prompts, à travers des messages JSON-RPC 2.0, et depuis juillet chaque requête se suffit à elle-même."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-12_ce-que-change-la-version-2026-07-28.md",
+     "titre": "ce que change la version 2026 07 28",
+     "date": "2026-11-12",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "specification",
+      "integration"
+     ],
+     "lien": "claude-code",
+     "resume": "La version 2026-07-28 supprime les sessions du protocole : MCP passe d'un échange bidirectionnel avec état à du requête-réponse, et beaucoup de code existant doit migrer."
+    },
+    {
+     "chemin": "05-mcp/fiches/2026-11-12_autorisation-oauth-dans-mcp.md",
+     "titre": "autorisation oauth dans mcp",
+     "date": "2026-11-12",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "autorisation",
+      "securite",
+      "specification"
+     ],
+     "lien": "agents",
+     "resume": "L'autorisation MCP, c'est OAuth 2.1 : le serveur MCP est un serveur de ressources, il ne doit accepter que des jetons émis pour lui, et rien ne s'applique aux serveurs locaux en stdio."
+    }
+   ]
   }
  ],
- "total_fiches": 16
+ "total_fiches": 25
 }
