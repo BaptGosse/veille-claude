@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-11",
+ "genere": "2026-12-14",
  "communs": [
   {
    "chemin": "README.md",
@@ -345,7 +345,46 @@
      "titre": "Glossaire - Claude Code"
     }
    ],
-   "fiches": []
+   "fiches": [
+    {
+     "chemin": "04-claude-code/fiches/2026-12-14_confidentialite-et-secrets.md",
+     "titre": "confidentialite et secrets",
+     "date": "2026-12-14",
+     "type": "primaire",
+     "fiabilite": "a-confirmer",
+     "tags": [
+      "confidentialite",
+      "cli"
+     ],
+     "lien": "mcp",
+     "resume": "En novembre, plusieurs versions de Claude Code durcissent ce qui sort de la machine : adresse e-mail, jetons et demandes de permission."
+    },
+    {
+     "chemin": "04-claude-code/fiches/2026-12-14_code-mode.md",
+     "titre": "code mode",
+     "date": "2026-12-14",
+     "type": "primaire",
+     "fiabilite": "a-confirmer",
+     "tags": [
+      "cli"
+     ],
+     "lien": "agents",
+     "resume": "Depuis le 12 novembre, Claude Code propose en option un « Code Mode » expérimental où Claude écrit du JavaScript pour appeler ses outils au lieu de les appeler un par un."
+    },
+    {
+     "chemin": "04-claude-code/fiches/2026-12-14_claude-code-en-equipe.md",
+     "titre": "claude code en equipe",
+     "date": "2026-12-14",
+     "type": "primaire",
+     "fiabilite": "a-confirmer",
+     "tags": [
+      "equipe",
+      "cli"
+     ],
+     "lien": "",
+     "resume": "Plusieurs nouveautés de novembre servent à cadrer l'usage de Claude Code par une organisation entière, pas seulement par un développeur seul."
+    }
+   ]
   },
   {
    "dossier": "05-mcp",
@@ -492,5 +531,5 @@
    ]
   }
  ],
- "total_fiches": 25
+ "total_fiches": 28
 }
