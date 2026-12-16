@@ -48,6 +48,6 @@ ne se lit pas de la même façon un mois après.
 | Sources suivies | 13 |
 | Questions de départ répondues | 3 sur 3 |
 | Questions ouvertes restantes | 2 |
-| Messages postés sur le canal | 10 |
-| Fiches renvoyant vers un autre axe | 6 sur 12 |
+| Messages postés sur le canal | 12 |
+| Fiches renvoyant vers un autre axe | 8 sur 12 |
 | Semaines sans activité | 5 |
