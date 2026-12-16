@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-14",
+ "genere": "2026-12-16",
  "communs": [
   {
    "chemin": "README.md",
@@ -77,6 +77,55 @@
     }
    ],
    "fiches": [
+    {
+     "chemin": "01-modeles/fiches/2026-12-16_sonnet-4-5-bien-retire.md",
+     "titre": "sonnet 4 5 bien retire",
+     "date": "2026-12-16",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "version"
+     ],
+     "lien": "claude-code",
+     "resume": "Le retrait annoncé a bien eu lieu le 30 novembre, et une nouvelle échéance est tombée depuis, Opus 4.5 part le 22 janvier 2027."
+    },
+    {
+     "chemin": "01-modeles/fiches/2026-12-16_le-prix-de-haiku-tranche.md",
+     "titre": "le prix de haiku tranche",
+     "date": "2026-12-16",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "tarification"
+     ],
+     "lien": "",
+     "resume": "Au-delà de cent mille tokens d'invite, Haiku 5.5 coûte 0,50 dollar en entrée et 2,50 en sortie, et le chiffre que j'avais relevé en novembre était faux."
+    },
+    {
+     "chemin": "01-modeles/fiches/2026-12-16_l-europe-existe-mais-pas-chez-anthropic.md",
+     "titre": "l europe existe mais pas chez anthropic",
+     "date": "2026-12-16",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "hebergement",
+      "tarification"
+     ],
+     "lien": "mcp",
+     "resume": "Ma réponse de novembre était trop courte : l'Europe n'existe toujours pas côté Anthropic, mais elle existe chez les deux partenaires cloud, à dix pour cent de plus et sans engagement écrit."
+    },
+    {
+     "chemin": "01-modeles/fiches/2026-12-16_cinq-semaines-sans-nouveau-modele.md",
+     "titre": "cinq semaines sans nouveau modele",
+     "date": "2026-12-16",
+     "type": "primaire",
+     "fiabilite": "haute",
+     "tags": [
+      "version"
+     ],
+     "lien": "agents",
+     "resume": "Aucun nouveau modèle et aucun changement de prix entre le 12 novembre et le 16 décembre, après quatre sorties en sept semaines, et tout ce qui a bougé concerne l'outillage autour."
+    },
     {
      "chemin": "01-modeles/fiches/2026-11-12_sorties-du-9-novembre.md",
      "titre": "sorties du 9 novembre",
@@ -531,5 +580,5 @@
    ]
   }
  ],
- "total_fiches": 28
+ "total_fiches": 32
 }

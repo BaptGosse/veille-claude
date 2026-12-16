@@ -2,7 +2,7 @@
 
 C'est le tableau que les quatre autres axes viennent chercher quand ils doivent arbitrer.
 
-**Dernière mise à jour : 12 novembre 2026.** Au-delà d'un mois sans mise à jour, ne pas
+**Dernière mise à jour : 16 décembre 2026.** Au-delà d'un mois sans mise à jour, ne pas
 s'en servir pour décider. Quatre modèles sont sortis entre le 22 septembre et le
 9 novembre, le tableau vieillit vite.
 
@@ -34,10 +34,9 @@ critère qui varie vraiment.
 La colonne ZDR coûte le haut de gamme. Fable et Mythos imposent trente jours de rétention
 et sont exclus du zero data retention sauf autorisation expresse.
 
-**À vérifier.** Les tarifs de Haiku 5.5 au-delà de 100 000 tokens d'invite. Deux lectures
-du 12 novembre donnent deux chiffres, 2 et 2,50 dollars d'un côté, 0,50 et 2,50 de
-l'autre. Le second est cohérent avec la note de l'annonce. À trancher en relisant la page
-de tarification.
+**Tranché le 16 décembre.** Au-delà de 100 000 tokens d'invite, Haiku 5.5 coûte 0,50 $ en
+entrée et 2,50 $ en sortie, soit cinq fois le tarif de part et d'autre du seuil. La valeur
+de 2 $ relevée en novembre était une erreur de lecture. En lot, 0,25 $ et 1,25 $.
 
 **Accès restreint.** Mythos 5.2 n'est pas une option ordinaire. C'est le même modèle que
 Fable 5.2 sans certains garde-fous, réservé aux organisations vérifiées par Anthropic.
@@ -77,14 +76,36 @@ Deux valeurs possibles pour l'`inference geo`, `global` par défaut et `us`. Pas
 Le stockage au repos n'accepte que `us`. Forcer les États-Unis coûte 1,1 fois le tarif
 standard.
 
-Conclusion pour un périmètre européen : aucune voie documentée côté Anthropic ne permet
-aujourd'hui de garantir une inférence en Europe. Deux pistes restent à instruire, les
-points d'accès régionaux de Bedrock et l'hôte européen qui apparaît dans la voie Google
-managed. Tant qu'elles ne sont pas vérifiées, la réponse est non.
+Conclusion révisée le 16 décembre, après avoir lu les pages des deux partenaires.
+
+| Voie | Europe possible ? | Comment | Surcoût |
+| --- | --- | --- | --- |
+| Claude API, Platform on AWS, Google Anthropic managed | non | `inference_geo` n'accepte que `us` et `global` | 1,1x pour forcer `us` |
+| Google managed | oui, zone UE | point d'accès multi-région `eu`, routage vers n'importe quelle région de l'Union | +10 % |
+| Amazon Bedrock | oui, région précise | point d'accès régional, ou profil d'inférence EU | +10 % |
+| Microsoft Foundry | non | déploiements US Data Zone ou mondial | |
+
+Trois réserves. Les points d'accès régionaux ne servent que Sonnet 4.6 et les modèles
+antérieurs, donc pour la gamme actuelle on n'obtient que la zone UE et pas une région
+nommée. Les pages décrivent un routage, pas un engagement contractuel, et ne disent rien
+du stockage ni des journaux. Et la liste des modèles réellement servis sur l'hôte européen
+n'est pas donnée.
+
+Réponse courte pour un arbitrage : c'est possible, mais par un partenaire cloud, pas par
+Anthropic, et ce qui n'est pas écrit dans la documentation doit être cherché au contrat.
+
+## Échéances à surveiller
+
+| Modèle | Statut | Date |
+| --- | --- | --- |
+| `claude-sonnet-4-5-20250929` | retiré côté Anthropic, déprécié sur Bedrock | 30/11/2026 |
+| `claude-opus-4-5-20251101` | déprécié le 23/11/2026, remplacé par Opus 5.5 | retrait le 22/01/2027 |
+| `claude-opus-4-8` | mode rapide retiré, le modèle reste | 30/11/2026 |
 
 ## Ce qui manque encore
 
-La colonne région par plateforme, une fois les deux pistes instruites.
+Les modèles réellement servis sur l'hôte européen de Google, et les régions Bedrock
+modèle par modèle.
 
 Le détail des protocoles d'évaluation, qui est dans les system cards. Tant qu'on ne les a
 pas lues, aucun score ne sert à départager deux modèles ici.

@@ -31,7 +31,7 @@ retenue, et `synthese.md` complétée au fil de l'eau.
 
 | Axe | Sources listées | Fiches | Synthèse |
 | --- | --- | --- | --- |
-| Modèles | oui | 8 | à jour au 12/11/2026 |
+| Modèles | oui | 12 | à jour au 16/12/2026 |
 | Skills | oui | 4 | à jour au 12/11/2026 |
 | Agents | oui | 4 | à jour au 12/11/2026 |
 | Claude Code | à faire | 0 | vide |
@@ -47,6 +47,7 @@ sources listées, il n'a rien à trier.
 | 12 novembre 2026 | mise en place du dépôt, arborescence et règles communes |
 | 12 novembre 2026 | premier cycle complet sur l'axe Modèles, sept fiches |
 | 12 novembre 2026 | premier cycle sur les axes Skills et Agents, quatre fiches chacun |
+| 16 décembre 2026 | rattrapage de l'axe Modèles, quatre fiches et un journal |
 | semaine du 17 novembre | chacun remplit son `sources.md` et branche ses flux |
 | à partir du 24 novembre | le cycle tourne, une fiche minimum par semaine et par personne |
 | fin de chaque mois | consolidation des synthèses et relecture croisée |

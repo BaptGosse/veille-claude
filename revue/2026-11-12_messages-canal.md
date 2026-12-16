@@ -61,3 +61,29 @@ une phrase et le lien. On garde une copie ici, ça fait la trace de la diffusion
 
 > Pour Nathan : par défaut les outils MCP sont en `always_ask` et les outils natifs de
 > l'agent en `always_allow`. La frontière de confiance passe exactement là.
+
+## 16 décembre 2026, axe Modèles
+
+> Confirmation : Sonnet 4.5 a bien été retiré le 30 novembre, comme annoncé ici il y a
+> cinq semaines. Il reste disponible en modèle déprécié sur Bedrock, mais plus côté
+> Anthropic.
+
+> Nouvelle échéance, et celle-là est proche : Opus 4.5 a été déprécié le 23 novembre,
+> retrait le 22 janvier 2027. Si un projet appelle encore cet identifiant, il reste cinq
+> semaines.
+
+> Correction de ma part. Le tarif de Haiku 5.5 au-delà de 100 000 tokens d'invite est bien
+> 0,50 $ en entrée et 2,50 $ en sortie. Le chiffre de 2 $ que j'avais noté en novembre
+> était faux. Le comparatif est corrigé.
+
+> Je reviens sur ce que j'ai écrit en novembre sur l'Europe, parce que c'était incomplet.
+> Il y a bien une option européenne, mais pas chez Anthropic : chez Google en multi-région
+> `eu`, et chez AWS en région nommée ou profil d'inférence EU. Dix pour cent de plus, et
+> pas d'engagement écrit dans la documentation.
+
+> Pour Marin : le mode rapide a été retiré d'Opus 4.8 le 30 novembre. Le modèle reste,
+> c'est l'option qui disparaît.
+
+> Pour Quentin : rien de neuf côté modèles en cinq semaines, mais beaucoup d'outillage
+> pour exploiter et surveiller des agents. Auto-hébergement des agents gérés, outils
+> asynchrones, OpenTelemetry sorti de bêta. Ça va dans ton axe.
